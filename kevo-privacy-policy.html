@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy</title>
+<style>
+  :root {
+    --ink: #1c1f26;
+    --ink-soft: #4a4f5a;
+    --line: #e3e6ea;
+    --bg: #fbfbfa;
+    --card: #ffffff;
+    --accent: #1f6f5c;
+    --accent-soft: #e6f2ef;
+    --radius: 10px;
+    --maxw: 760px;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .wrap {
+    max-width: var(--maxw);
+    margin: 0 auto;
+    padding: 56px 24px 96px;
+  }
+
+  header.top {
+    margin-bottom: 40px;
+  }
+
+  .eyebrow {
+    display: inline-block;
+    font-size: 12.5px;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--accent);
+    background: var(--accent-soft);
+    padding: 5px 10px;
+    border-radius: 999px;
+    margin-bottom: 18px;
+  }
+
+  h1 {
+    font-size: 30px;
+    line-height: 1.25;
+    margin: 0 0 10px;
+    letter-spacing: -0.01em;
+  }
+
+  .meta {
+    color: var(--ink-soft);
+    font-size: 14.5px;
+    margin: 0;
+  }
+
+  .summary-card {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 24px 26px;
+    margin: 32px 0 44px;
+  }
+
+  .summary-card h2 {
+    font-size: 15px;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--accent);
+    margin: 0 0 14px;
+  }
+
+  .summary-card ul {
+    margin: 0;
+    padding-left: 20px;
+  }
+
+  .summary-card li {
+    margin-bottom: 8px;
+  }
+
+  .summary-card li:last-child { margin-bottom: 0; }
+
+  section {
+    margin-bottom: 38px;
+  }
+
+  h2.section-title {
+    font-size: 19px;
+    margin: 0 0 12px;
+    padding-top: 6px;
+    border-top: 1px solid var(--line);
+    padding-top: 28px;
+  }
+
+  section:first-of-type h2.section-title {
+    border-top: none;
+    padding-top: 0;
+  }
+
+  p { margin: 0 0 14px; color: var(--ink); }
+  p:last-child { margin-bottom: 0; }
+
+  ul.plain { padding-left: 20px; margin: 0 0 14px; }
+  ul.plain li { margin-bottom: 6px; }
+
+  code {
+    background: var(--accent-soft);
+    padding: 1px 6px;
+    border-radius: 4px;
+    font-size: 0.92em;
+  }
+
+  .contact-box {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 20px 24px;
+  }
+
+  a { color: var(--accent); }
+
+  footer {
+    margin-top: 56px;
+    padding-top: 24px;
+    border-top: 1px solid var(--line);
+    color: var(--ink-soft);
+    font-size: 13.5px;
+  }
+
+  @media (max-width: 480px) {
+    .wrap { padding: 40px 18px 72px; }
+    h1 { font-size: 25px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="top">
+    <span class="eyebrow">Privacy Policy</span>
+    <h1>Kevo – Password & Card Vault - Privacy Policy</h1>
+    <p class="meta">Last updated: 25-JUL-2026 · Applies to the Kevo – Password & Card Vault Android application</p>
+  </header>
+
+  <div class="summary-card">
+    <h2>In short</h2>
+    <ul>
+      <li>Kevo stores everything you enter <strong>only on your device</strong>.</li>
+      <li>The app has <strong>no internet permission</strong> - it cannot send data anywhere, even if it wanted to.</li>
+      <li>We do not collect, see, receive, sell, or share any of your information, because there is no channel for it to leave your device.</li>
+      <li>There are no accounts, no analytics, no ads, and no third-party services of any kind.</li>
+<!--      <li>Biometric unlock (fingerprint/face) is handled entirely by Android's own Keystore system on your device - we never receive your biometric data.</li>-->
+    </ul>
+  </div>
+
+  <section>
+    <h2 class="section-title">Who this policy covers</h2>
+    <p>This policy describes how Kevo ("the app," "we," "our") handles information when you use it on your Android device. It applies to everyone who installs the app.</p>
+  </section>
+
+  <section>
+    <h2 class="section-title">What information the app stores</h2>
+    <p>Kevo is designed to store sensitive financial information you choose to enter, such as bank account details, card numbers, PINs, identification numbers, passwords, and notes you create yourself.</p>
+    <p>This information is:</p>
+    <ul class="plain">
+      <li>Encrypted on your device using AES-256-GCM before it is written to storage.</li>
+      <li>Protected by a master password that <strong>we never see and never store</strong> - only a cryptographic verification token derived from it is kept, which cannot be used to reconstruct your password.</li>
+      <li>Stored exclusively in a local database on your device, inside the app's private storage area, which other apps cannot access.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2 class="section-title">What we do not do</h2>
+    <p>Because Kevo does not request the Android <code>INTERNET</code> permission, the app has no technical ability to transmit data over a network, under any circumstance. As a direct result:</p>
+    <ul class="plain">
+      <li>We do not collect your data on any server, because we do not operate one for this app.</li>
+      <li>We do not use analytics, tracking, or advertising SDKs of any kind.</li>
+      <li>We do not sell, rent, or share your information with any third party, because it never reaches us.</li>
+      <li>We do not sync your vault to any cloud service automatically.</li>
+      <li>Crash logs, if any occur, are written only to a local file on your device for your own troubleshooting and are never uploaded anywhere.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2 class="section-title">Data deletion</h2>
+    <p>You are always in control of your data. You can delete individual records, sections, or your entire vault at any time from within the app. Because everything is stored locally, deleting the app itself (uninstalling it) permanently removes all associated data from your device, unless a backup file was separately saved elsewhere by you.</p>
+  </section>
+
+  <section>
+    <h2 class="section-title">Children's privacy</h2>
+    <p>Kevo is not directed at children and is not designed to knowingly collect information from children, consistent with the fact that it does not collect information from anyone at all.</p>
+  </section>
+
+  <section>
+    <h2 class="section-title">Changes to this policy</h2>
+    <p>If this policy changes - for example, if a future version of the app adds an optional feature that changes how data is handled - we will update this page and revise the "Last updated" date above. We encourage you to review this page periodically.</p>
+  </section>
+
+  <section>
+    <h2 class="section-title">Contact</h2>
+    <div class="contact-box">
+      <p>If you have questions about this privacy policy or how Kevo handles information, contact us at:</p>
+      <p><a href="mailto:[giantwavetech@gmail.com]">giantwavetech@gmail.com</a></p>
+    </div>
+  </section>
+
+  <footer>
+    Kevo - a locally-encrypted, offline personal vault for Android.
+  </footer>
+
+</div>
+</body>
+</html>
